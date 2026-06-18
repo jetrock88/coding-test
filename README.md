@@ -1,6 +1,6 @@
 # Coding Test
 
-A practise project for learning Git and GitHub workflows.
+A practice project for learning Git and GitHub workflows.
 
 ## Getting Started
 
@@ -10,4 +10,4 @@ A practise project for learning Git and GitHub workflows.
 
 ## Contributing
 
-Contributions are welcom! Please open an issue or submit a pull request.
+Contributions are welcome! Please open an issue or submit a pull request.
